@@ -1,0 +1,47 @@
+/* Layout: search bar on top, split panel below */
+Screen {
+    layout: vertical;
+}
+
+#search-bar {
+    height: 3;
+    margin: 1 1 0 1;
+    border: round $accent;
+}
+
+#search-bar:focus {
+    border: round $warning;
+}
+
+#body {
+    height: 1fr;
+    padding: 0 1 1 1;
+}
+
+#sidebar {
+    width: 2fr;
+    min-width: 30;
+}
+
+#results-list {
+    border: round $primary;
+}
+
+#results-list:focus {
+    border: round $warning;
+}
+
+#preview-pane {
+    width: 3fr;
+    margin-left: 1;
+}
+
+#preview {
+    border: round $secondary;
+    padding: 1;
+}
+
+/* ResultRow is defined in app.py, keep its styling here */
+ResultRow {
+    padding: 0 1;
+}
