@@ -5,3 +5,4 @@ dist/
 build/
 *.egg-info/
 .claude/settings.local.json
+.mdsearch.db
