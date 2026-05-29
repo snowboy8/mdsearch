@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdsearch"
+version = "0.1.0"
+description = "A TUI tool for searching markdown notes with full-text search"
+requires-python = ">=3.11"
+dependencies = [
+    "textual>=0.40.0",
+]
+
+[project.scripts]
+mdsearch = "mdsearch.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["mdsearch*"]
