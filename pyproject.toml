@@ -1,0 +1,8 @@
+[project]
+name = "mdsearch"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+mdsearch = "mdsearch.cli:main"
